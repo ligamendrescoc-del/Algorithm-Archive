@@ -1,2 +1,2 @@
-# Algorithm-Archive
-The Algorithm Archive is a collaborative online project with the goal of creating a comprehensive guide to important algorithms in all programming languages. It is structured as a collaboratively written book, focusing on algorithms that the community finds useful and necessary, thoug
+# BASIC INVENTORY FOR NATIONAL BOOK STORE
+A basic inventory system for National Book Store tracks and manages the quantity of books, school supplies, and other items in stock across different store locations and warehouses.
